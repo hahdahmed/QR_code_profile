@@ -287,6 +287,26 @@ h1 {
   border-radius: inherit;
 }
 
+
+/* Etisalat Cash */
+
+.etisalat {
+  width: 100%;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.etisalat .social-icon {
+  background: #16a34a;
+}
+
+.etisalat .arrow {
+  color: #16a34a;
+}
+
+
 @keyframes dropdown {
   from {
     opacity: 0;
